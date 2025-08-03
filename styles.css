@@ -1,0 +1,17 @@
+h1 {
+  font-family: "montserrat";
+  font-weight: bold;
+  color: rgb(94, 129, 217);
+}
+
+button {
+    background-color: #f375c5;
+    color: white;              
+    border: 2px solid #0c0d0c;  
+    padding: 10px 20px;
+}
+
+button:hover {
+    background-color: #0c0d0c;
+    color: #f375c5;
+}
